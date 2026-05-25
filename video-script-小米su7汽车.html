@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>短视频方案: 小米SU7汽车</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;background:#0f0f0f;color:#e0e0e0;line-height:1.6}
+  .container{max-width:860px;margin:0 auto;padding:40px 24px}
+
+  /* Hero */
+  .hero{background:linear-gradient(135deg,#ff0050,#ff7b00);padding:40px;border-radius:20px;margin-bottom:28px}
+  .hero h1{font-size:28px;margin-bottom:8px;color:#fff}
+  .hero .topic{font-size:20px;opacity:.9;font-weight:500}
+  .hero .date{font-size:12px;opacity:.6;margin-top:8px}
+
+  /* Meta */
+  .meta-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .meta-tag{padding:4px 14px;background:#222;border:1px solid #333;border-radius:20px;font-size:12px;color:#bbb}
+  .meta-audience{font-size:14px;color:#aaa;margin-bottom:8px}
+  .meta-golden{padding:14px 18px;background:linear-gradient(135deg,rgba(255,0,80,.1),rgba(255,123,0,.1));border:1px solid rgba(255,0,80,.2);border-radius:12px;font-size:14px;color:#ff7b00;margin-bottom:24px;line-height:1.5}
+
+  /* Sections */
+  .section{background:#1a1a1a;border-radius:16px;padding:32px;margin-bottom:20px;border:1px solid #2a2a2a}
+  .section h2{font-size:18px;color:#fff;margin-bottom:20px;display:flex;align-items:center;gap:8px}
+
+  /* Full script */
+  .script-line{padding:14px 18px;background:#111;border-radius:10px;margin-bottom:8px;border-left:3px solid #ff0050}
+  .sl-top{display:flex;gap:8px;margin-bottom:6px}
+  .sl-dur{font-size:10px;background:#333;color:#ff7b00;padding:2px 8px;border-radius:8px}
+  .sl-emo{font-size:11px;color:#888}
+  .sl-text{font-size:15px;color:#e0e0e0;line-height:1.6}
+  .sl-overlay{font-size:12px;color:#666;margin-top:6px}
+
+  /* Storyboard */
+  .shot-card{background:#111;border-radius:14px;margin-bottom:14px;overflow:hidden;border:1px solid #222}
+  .shot-header{display:flex;align-items:center;gap:10px;padding:12px 16px;background:#1a1a1a;border-bottom:1px solid #222}
+  .shot-num{font-weight:700;color:#ff7b00;font-size:14px}
+  .shot-dur{font-size:11px;background:#333;color:#aaa;padding:2px 8px;border-radius:8px}
+  .shot-type{font-size:11px;color:#888}
+  .shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  @media(max-width:600px){.shot-grid{grid-template-columns:1fr}}
+  .shot-cell{padding:14px 16px;border-bottom:1px solid #1a1a1a;border-right:1px solid #1a1a1a}
+  .shot-cell:nth-child(even){border-right:none}
+  .shot-cell.full{grid-column:1/-1;border-right:none}
+  .shot-cell strong{display:block;font-size:11px;color:#666;margin-bottom:4px;text-transform:uppercase;letter-spacing:.5px}
+  .shot-cell p{font-size:13px;color:#ccc;line-height:1.5}
+  .shot-trans{font-size:10px;color:#555;padding:6px 16px;text-align:right}
+
+  /* Titles */
+  .title-card{padding:18px 20px;border-radius:12px;margin-bottom:10px}
+  .title-card.douyin{background:rgba(255,0,80,.06);border:1px solid rgba(255,0,80,.15)}
+  .title-card.xhs{background:rgba(255,59,92,.06);border:1px solid rgba(255,59,92,.15)}
+  .title-card.bili{background:rgba(0,161,214,.06);border:1px solid rgba(0,161,214,.15)}
+  .title-platform{font-size:12px;margin-bottom:6px}
+  .title-text{font-size:16px;font-weight:600;color:#fff;margin-bottom:6px;line-height:1.5}
+  .title-why{font-size:12px;color:#888}
+  .desc-card{background:#111;border-radius:12px;padding:16px 20px;margin-bottom:10px;border:1px solid #222}
+  .desc-card strong{display:block;font-size:12px;color:#666;margin-bottom:6px}
+  .desc-card p{font-size:13px;color:#bbb;line-height:1.55}
+
+  /* Production */
+  .prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:600px){.prod-grid{grid-template-columns:1fr}}
+  .prod-item{padding:16px;background:#111;border-radius:10px;border:1px solid #222}
+  .prod-item.full{grid-column:1/-1}
+  .prod-item strong{display:block;font-size:12px;color:#666;margin-bottom:6px}
+  .prod-item p{font-size:13px;color:#bbb;line-height:1.55}
+
+  footer{text-align:center;color:#555;font-size:11px;margin-top:32px}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="hero">
+    <h1>🎬 短视频制作方案</h1>
+    <div class="topic">小米SU7汽车</div>
+    <div class="date">2026/5/25 17:22:32</div>
+  </div>
+
+  
+    <div class="meta-row">
+      <div class="meta-tag">混剪卡点</div>
+      <div class="meta-tag">50-55s</div>
+      <div class="meta-tag">轻松幽默+小部分专业干货，语速偏快但信息清晰</div>
+    </div>
+    <div class="meta-audience">🎯 25-35岁，对科技、汽车感兴趣的年轻职场人，关注性价比和新潮设计的购车潜在用户</div>
+    <div class="meta-golden">⚡ 黄金3秒：开头直接抛出反常识结论——“小米SU7有个设计，雷军在发布会上根本没提”，用悬念钩子瞬间抓住用户的好奇心，搭配快节奏画面切换和音效，让人想一探究竟。</div>
+
+  <div class="section"><h2>🎙 完整口播脚本</h2>
+    <div class="script-line">
+      <div class="sl-top">
+        <span class="sl-dur">8s</span>
+        <span class="sl-emo">略带兴奋和神秘，像在和朋友分享秘密</span>
+      </div>
+      <p class="sl-text">家人们，小米SU7提车三天，我发现了一个发布会上雷总完全没讲的骚操作，真的绝了，你先别划走，就30秒，绝对刷新你对这台车的认知。</p>
+      <p class="sl-overlay">📺 字幕叠加：雷军没讲的隐藏设计</p>
+    </div>
+    <div class="script-line">
+      <div class="sl-top">
+        <span class="sl-dur">14s</span>
+        <span class="sl-emo">先调侃后转为认真吃惊，语气有顿挫</span>
+      </div>
+      <p class="sl-text">第一个，你以为这个中控大屏只能转来转去装个逼？错！它其实是一个隐藏的“移动会议室”，只要你接上蓝牙键盘，它就能直接打开网页版的飞书和腾讯会议，而且——注意看这个角度——旋转过来刚好卡住不挡出风口，比我那台三十多万的油车还懂打工人。</p>
+      <p class="sl-overlay">📺 字幕叠加：移动会议室？</p>
+    </div>
+    <div class="script-line">
+      <div class="sl-top">
+        <span class="sl-dur">10s</span>
+        <span class="sl-emo">轻松调侃，最后一句带着坏笑</span>
+      </div>
+      <p class="sl-text">第二个，你肯定不知道主驾座椅下面藏了个小抽屉，刚好能塞下一双平底鞋或者一把折叠伞，女士们直接狂喜，男同胞也别笑，藏私房钱它不香吗？</p>
+      <p class="sl-overlay">📺 字幕叠加：主驾隐藏抽屉 | 藏鞋藏伞藏私房钱</p>
+    </div>
+    <div class="script-line">
+      <div class="sl-top">
+        <span class="sl-dur">12s</span>
+        <span class="sl-emo">从惊讶到佩服，语气逐渐肯定</span>
+      </div>
+      <p class="sl-text">第三个，就离谱！天幕玻璃的隔热效果，实际测下来比Model 3竟然低了整整9度，前挡风玻璃里还悄悄加了一层镀银膜，大中午开车头顶不烫，不需要再买遮阳帘了，这波成本得加鸡腿。</p>
+      <p class="sl-overlay">📺 字幕叠加：实测比Model 3低9°C | 隐藏镀银膜</p>
+    </div>
+    <div class="script-line">
+      <div class="sl-top">
+        <span class="sl-dur">11s</span>
+        <span class="sl-emo">坦诚中带点小吐槽，最后转为互动邀请</span>
+      </div>
+      <p class="sl-text">当然槽点也有，比如门把手冬天万一冻住怎么办啊，这个我还没试过，北方的朋友到时候反馈一下。不过总体，这几个小心思确实让我觉得小米是认真在抠细节，你觉得哪个最实用，评论区告诉我。</p>
+      <p class="sl-overlay">📺 字幕叠加：槽点：门把手怕冻？| 你觉得哪个最实用？</p>
+    </div></div>
+
+  <div class="section"><h2>📸 详细分镜脚本</h2>
+    <div class="shot-card">
+      <div class="shot-header">
+        <span class="shot-num">镜头 1</span>
+        <span class="shot-dur">3s</span>
+        <span class="shot-type">中景→近景 · 手持微晃，快速推近</span>
+      </div>
+      <div class="shot-grid">
+        <div class="shot-cell">
+          <strong>画面</strong>
+          <p>地下车库内，博主从车头侧身突然探头，手指向镜头，表情神秘，小米SU7的矩阵大灯呼吸灯带刚好亮起，背景有暖色轮廓光。</p>
+        </div>
+        <div class="shot-cell">
+          <strong>字幕</strong>
+          <p>画面中央弹跳式大标题：“雷军没讲的秘密”，字体粗体带动态阴影</p>
+        </div>
+        <div class="shot-cell full">
+          <strong>音频</strong>
+          <p>旁白第一句 + BGM以低音鼓点切入，配合一声“叮”的清脆提示音</p>
+        </div>
+      </div>
+      <div class="shot-trans">转场：从黑屏闪白切割转场</div>
+    </div>
+    <div class="shot-card">
+      <div class="shot-header">
+        <span class="shot-num">镜头 2</span>
+        <span class="shot-dur">4s</span>
+        <span class="shot-type">特写→近景 · 镜头快速甩向中控屏，变焦跟随手指动作</span>
+      </div>
+      <div class="shot-grid">
+        <div class="shot-cell">
+          <strong>画面</strong>
+          <p>博主点击中控屏旋转，屏幕横过来，随后从副驾拿出一个蓝牙折叠键盘，点亮屏幕显示飞书界面，出风口特意避开屏幕。</p>
+        </div>
+        <div class="shot-cell">
+          <strong>字幕</strong>
+          <p>右下角小字标注：“旋转后完美避开出风口”</p>
+        </div>
+        <div class="shot-cell full">
+          <strong>音频</strong>
+          <p>旁白第二句前半 + BGM加入轻快电子琶音，转屏时加“唰”的音效</p>
+        </div>
+      </div>
+      <div class="shot-trans">转场：快速摇镜转场</div>
+    </div>
+    <div class="shot-card">
+      <div class="shot-header">
+        <span class="shot-num">镜头 3</span>
+        <span class="shot-dur">4s</span>
+        <span class="shot-type">全景→特写 · 俯拍掠过主驾座椅，然后快速下移到座椅底部</span>
+      </div>
+      <div class="shot-grid">
+        <div class="shot-cell">
+          <strong>画面</strong>
+          <p>从门边伸手拉开座椅下方的小抽屉，里面放着折叠伞和一双平底鞋，光线用车内氛围灯暖黄色照亮。</p>
+        </div>
+        <div class="shot-cell">
+          <strong>字幕</strong>
+          <p>大标题：“主驾隐藏小抽屉”，下方小字：“鞋子雨伞专属位”</p>
+        </div>
+        <div class="shot-cell full">
+          <strong>音频</strong>
+          <p>旁白第二句后半 + BGM节奏变俏皮，拉开抽屉时加弹簧弹跳音效</p>
+        </div>
+      </div>
+      <div class="shot-trans">转场：直接硬切</div>
+    </div>
+    <div class="shot-card">
+      <div class="shot-header">
+        <span class="shot-num">镜头 4</span>
+        <span class="shot-dur">4s</span>
+        <span class="shot-type">特写 · 固定镜头，浅景深</span>
+      </div>
+      <div class="shot-grid">
+        <div class="shot-cell">
+          <strong>画面</strong>
+          <p>手持红外测温枪对准天幕玻璃，屏幕上显示温度读数，再快速切到Model 3天幕的对比画面(分屏或者照片插入)，数字变化明显。</p>
+        </div>
+        <div class="shot-cell">
+          <strong>字幕</strong>
+          <p>左半边：“SU7 前挡 38°C” ；右半边闪出红色大数字：“Model 3 47°C”，差异用红色下降箭头强调</p>
+        </div>
+        <div class="shot-cell full">
+          <strong>音频</strong>
+          <p>旁白第三句 + BGM节奏加强，温度出来时加数字跳动音效“滴答滴答”</p>
+        </div>
+      </div>
+      <div class="shot-trans">转场：分屏闪切</div>
+    </div>
+    <div class="shot-card">
+      <div class="shot-header">
+        <span class="shot-num">镜头 5</span>
+        <span class="shot-dur">5s</span>
+        <span class="shot-type">中景 · 稳定器环绕运动</span>
+      </div>
+      <div class="shot-grid">
+        <div class="shot-cell">
+          <strong>画面</strong>
+          <p>博主走到车头，手拍机盖，再指向门把手，做出夸张的冻住表情（提前拍的表演），然后无奈耸肩，环境灯光转冷色调。</p>
+        </div>
+        <div class="shot-cell">
+          <strong>字幕</strong>
+          <p>上方弹出：“隐藏槽点预警”，下方小字：“北方冬天冻门把手？”</p>
+        </div>
+        <div class="shot-cell full">
+          <strong>音频</strong>
+          <p>旁白第四句前半 + BGM突然加入一点搞怪音效，耸肩时加卡通弹簧音</p>
+        </div>
+      </div>
+      <div class="shot-trans">转场：淡入淡出转场</div>
+    </div>
+    <div class="shot-card">
+      <div class="shot-header">
+        <span class="shot-num">镜头 6</span>
+        <span class="shot-dur">5s</span>
+        <span class="shot-type">近景 · 固定</span>
+      </div>
+      <div class="shot-grid">
+        <div class="shot-cell">
+          <strong>画面</strong>
+          <p>博主微笑面对镜头，背后SU7的贯穿尾灯亮起形成光晕，手指在屏幕前轻点，画面上出现点赞、收藏、评论图标的小动画。</p>
+        </div>
+        <div class="shot-cell">
+          <strong>字幕</strong>
+          <p>中间大标题：“你觉得哪个设计更香？” 下方一行小字：“评论区等你”</p>
+        </div>
+        <div class="shot-cell full">
+          <strong>音频</strong>
+          <p>旁白最后一句 + BGM淡出，结尾加轻柔的提示音“叮”</p>
+        </div>
+      </div>
+      <div class="shot-trans">转场：无，上拉黑幕结束</div>
+    </div></div>
+
+  <div class="section"><h2>📝 多平台标题 & 封面</h2>
+    <div class="title-card douyin">
+      <div class="title-platform">🎵 抖音</div>
+      <div class="title-text">雷军没讲的隐藏设计！SU7这3个小心思太绝了</div>
+      <div class="title-why">抖音需要制造悬念和意外，用“雷军没讲”“隐藏”这样的词触发好奇心，同时数字“3个”降低观看成本，结合标签#小米SU7 #隐藏功能 容易上热门。</div>
+    </div>
+    <div class="title-card xhs">
+      <div class="title-platform">📕 小红书</div>
+      <div class="title-text">🚗小米SU7提车3天，发现4个没人说的细节！打工人狂喜</div>
+      <div class="title-why">小红书用户喜欢真实体验和细节挖掘，emoji增加视觉吸引力，“没人说”“狂喜”有共鸣感，而“打工人”精准戳中该平台年轻职场人群的情绪点，点击率高。</div>
+    </div>
+    <div class="title-card bili">
+      <div class="title-platform">📺 B站</div>
+      <div class="title-text">【深度体验】小米SU7这3个反常识设计，雷军真没吹牛？实测温度和隐藏抽屉</div>
+      <div class="title-why">B站用户对“反常识”“实测”等深度向标题敏感，带问号引发争议欲，同时包含具体关键词（温度、抽屉），便于搜索和展现专业性，适合长视频/中视频分发。</div>
+    </div>
+    <div class="desc-card">
+      <strong>描述文案 & 标签</strong>
+      <p>刚提小米SU7，发现一些发布会上没大肆宣传的干货设计，这期全部分享给你。你最喜欢哪一个细节？有没有想吐槽的地方？评论区聊一波！求个点赞收藏让更多车友看到～
+#小米SU7 #小米汽车 #提车日记 #新能源汽车 #隐藏功能 #汽车评测</p>
+    </div>
+    <div class="desc-card cover">
+      <strong>封面建议</strong>
+      <p>构图：博主靠近左侧，右方留白放大标题；背景是SU7亮着大灯的45度前脸，光感强烈。主标题：“雷军没讲的隐藏设计”，副标题：“SU7这3个小心思绝了！”文字用粗体带橙色描边，整体配色以黑金/科技蓝为主，突出高级感和神秘感。</p>
+    </div></div>
+
+  <div class="section"><h2>🎛 制作指导</h2>
+    <div class="prod-grid">
+      <div class="prod-item"><strong>🎵 BGM</strong><p>推荐风格：快节奏电子/轻量future bass，开场低音鼓点营造悬念，主歌加入清脆琶音，温度对比段落鼓组加强，最后轻快淡出。参考曲目：Approaching Nirvana - Fade Away (Instrumental) 或类似Lofi & electronic mixed。</p></div>
+      <div class="prod-item"><strong>🔊 音效节点</strong><p>0:03 清脆提示音“叮”配合开场标题弹出<br>0:08 中控屏旋转“唰”声<br>0:15 抽屉拉开弹簧音“boing”<br>0:22 温度数字跳动音效“滴答滴答”<br>0:30 耸肩时卡通弹簧音“duang”<br>0:38 最后互动提示音“叮”</p></div>
+      <div class="prod-item"><strong>⏱ 节奏控制</strong><p>整体快节奏卡点，0-8秒钩子期语速最快，画面切换频繁；8-22秒展示第一个功能时放慢一点让观众看清屏幕旋转和抽屉；22-34秒温度对比段落鼓点加强，画面快速分屏切换制造冲击；34-45秒吐槽段语气松弛，带点停顿；结尾5秒留白互动。</p></div>
+      <div class="prod-item"><strong>🎬 拍摄道具</strong><p>小米SU7一辆（最好夕阳橙/海湾蓝）、蓝牙折叠键盘、折叠伞/平底鞋、红外测温枪、Model3天幕温度对比图（可后期制作）、拍摄用稳定器/小滑轨、小型LED补光灯。</p></div>
+      <div class="prod-item full"><strong>💬 互动设计</strong><p>第一个功能讲完：“你觉得这个移动办公功能实用吗？1分到10分打几分？”<br>结尾：“这三个设计你站哪一个？北方的朋友，门把手冻住过吗？评论区见真章”</p></div>
+    </div></div>
+
+  <footer>AI 短视频内容生成系统 · 2026-05-25T09:22:32.048Z</footer>
+</div>
+</body>
+</html>
